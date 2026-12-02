@@ -1,8 +1,12 @@
 # Mapa de pré-requisitos
 
-**Nome:** Ana Vitoria, Nicolly Cinthian e Nayara Matos  
-**Equipe:** Witch devs  
+**Nome:** Ana Vitoria, Nicolly Cinthian e Nayara Matos
+
+**Equipe:** Witch devs
+
 **Data:** 13/08/2026
+
+Marque **uma opção por linha**. Este diagnóstico não vale nota.
 
 | Eixo | 🟢 Verde | 🟡 Amarelo | 🔴 Vermelho | O que preciso praticar? |
 |---|:---:|:---:|:---:|---|

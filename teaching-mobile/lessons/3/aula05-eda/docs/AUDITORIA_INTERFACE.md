@@ -1,12 +1,13 @@
 # M1 — Scanner de Barreiras
 
-**Registro de referência:** diagnóstico retrospectivo da versão inicial do código, comparado com a correção implementada em app/index.tsx. Não substitui a observação presencial de 60 segundos exigida pela atividade.
+**Regra:** durante os primeiros 60 segundos, não altere o código. Use o app.
 
-| # | Barreira identificada na versão inicial | Evidência concreta | Quem pode ser prejudicado? | Prioridade |
+| # | Barreira observada | Evidência concreta | Quem pode ser prejudicado? | Prioridade |
 |---|---|---|---|---|
 | 1 | O filtro não apresentava retorno visual claro durante o toque. | O registro do teste cruzado informa ausência de feedback visual de pressionamento; a versão corrigida passou a usar o estado pressed. | Pessoas que precisam perceber claramente que a ação foi acionada, inclusive em telas sensíveis ao toque. | alta |
 | 2 | A ação não estava descrita com semântica acessível suficiente. | A correção adicionou accessibilityRole, accessibilityLabel e accessibilityState ao Pressable. | Pessoas que usam leitor de tela ou recursos de acessibilidade. | alta |
 | 3 | O alvo de toque precisava de dimensão mínima mais confortável. | A correção documentada adotou altura mínima de 48 dp no controle. | Pessoas com dificuldade de precisão motora ou que usam telas pequenas. | média |
+| 4 | **Pendente de observação presencial.** | Ainda é necessário registrar a barreira encontrada pela dupla visitante durante os 60 segundos. | A identificar após o teste. | pendente |
 
 ## Duas barreiras que vamos corrigir primeiro
 
