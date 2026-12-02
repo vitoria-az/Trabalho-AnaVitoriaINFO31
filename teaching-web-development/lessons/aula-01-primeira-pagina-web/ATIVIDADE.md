@@ -17,19 +17,16 @@ Preencha individualmente [`docs/mapa-pre-requisitos.md`](./docs/mapa-pre-requisi
 1. Escolha uma forma de iniciar o servidor:
 
    **Com npm/npx:**
-
    ```powershell
    npx serve .
    ```
 
    **Com Python 3 no Windows:**
-
    ```powershell
    py -m http.server 8000
    ```
 
    Se `py` não for reconhecido:
-
    ```powershell
    python -m http.server 8000
    ```
@@ -80,12 +77,7 @@ git log -1 --oneline
 
 Responda em até quatro linhas:
 
-1. Quem iniciou a requisição e quem respondeu? 
-O navegador enviou a requisição HTTP e o sercidor local (npx serve) respondeu entregando os arquivos.
-
-2. Qual é a diferença entre o arquivo HTML e o DOM observado no navegador? O html é o arquivo estático no disco,o DOM é a estrutura em memória alterada dinamicamente pelo JavaScript.
-
-3. Qual evidência prova que a equipe concluiu o primeiro incremento?O Hash e a mensagem gerados pelo comando `git log -1 --oneline`.
-
-4. Qual rota de execução a dupla utilizou: npm/npx ou Python?
-Rota npm/npx (comando npx serve).
+1. **Quem iniciou a requisição e quem respondeu?** O navegador enviou a requisição HTTP e o servidor local (npx serve) respondeu entregando os arquivos.
+2. **Qual é a diferença entre o arquivo HTML e o DOM observado no navegador?** O HTML é o arquivo no disco; o DOM é a estrutura em memória criada pelo navegador e que pode ser alterada pelo JavaScript.
+3. **Qual evidência prova que a equipe concluiu o primeiro incremento?** O hash e a mensagem registrados por `git log -1 --oneline`, junto com a página funcionando.
+4. **Qual rota de execução a dupla utilizou: npm/npx ou Python?** Rota npm/npx, usando `npx serve`, conforme anotado na atividade.
